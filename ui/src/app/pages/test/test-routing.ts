@@ -1,79 +1,58 @@
 import { Route } from '@angular/router';
 
+/**
+ * 对齐 sys_menu path：
+ * - /default/test/dict
+ * - /default/test/rbac/*
+ * - /default/test/demo/*
+ * - /default/test/iot/*
+ * - /default/test/oauth2（分组）及 oauth2-* 叶子
+ */
 export default [
-  { path: '', redirectTo: 'permission', pathMatch: 'full' },
-  { path: 'dict', title: '字典管理', data: { key: 'dict' }, loadComponent: () => import('./dict/dict.component').then(m => m.DictComponent) },
+  { path: '', redirectTo: 'rbac', pathMatch: 'full' },
   {
-    path: 'permission',
-    title: '权限资源组',
-    data: { key: 'rbac-permission' },
-    loadComponent: () => import('./permission/permission-list.component').then(m => m.PermissionListComponent)
+    path: 'dict',
+    title: 'menu.default:test:dict',
+    data: { key: 'dict' },
+    loadComponent: () => import('./dict/dict.component').then(m => m.DictComponent)
   },
   {
-    path: 'permission/:id',
-    title: '配置权限资源组',
-    data: { key: 'rbac-permission-config' },
-    loadComponent: () => import('./permission/permission-config.component').then(m => m.PermissionConfigComponent)
+    path: 'rbac',
+    title: 'menu.default:test:rbac',
+    loadChildren: () => import('./rbac/rbac-routing')
   },
   {
-    path: 'role-assignment',
-    title: '角色管理（测试）',
-    data: { key: 'rbac-role-assignment' },
-    loadComponent: () => import('./role-assignment/role-list.component').then(m => m.RoleListComponent)
+    path: 'demo',
+    title: 'menu.default:test:demo',
+    loadChildren: () => import('./demo/demo-routing')
   },
   {
-    path: 'menu',
-    title: '菜单管理（测试）',
-    data: { key: 'rbac-test-menu' },
-    loadComponent: () => import('./menu/test-menu.component').then(m => m.TestMenuComponent)
+    path: 'iot',
+    title: 'menu.default:test:iot',
+    loadChildren: () => import('./iot/iot-routing')
   },
   {
-    path: 'account',
-    title: '账号管理（测试）',
-    data: { key: 'rbac-test-account' },
-    loadComponent: () => import('./account/test-account.component').then(m => m.TestAccountComponent)
-  },
-  {
-    path: 'api',
-    title: 'API 资源管理',
-    data: { key: 'rbac-test-api' },
-    loadComponent: () => import('./api/api-list.component').then(m => m.ApiListComponent)
-  },
-  {
-    path: 'audit-demo',
-    title: '审计演示（测试）',
-    data: { key: 'rbac-test-audit-demo' },
-    loadComponent: () => import('./audit-demo/audit-demo-list.component').then(m => m.AuditDemoListComponent)
-  },
-  {
-    path: 'codegen',
-    title: '代码生成（测试）',
-    data: { key: 'rbac-test-codegen' },
-    loadComponent: () => import('./codegen/codegen.component').then(m => m.CodegenComponent)
-  },
-  {
-    path: 'product',
-    title: 'Product（测试）',
-    data: { key: 'rbac-test-product' },
-    loadComponent: () => import('./product/product.component').then(m => m.ProductComponent)
+    path: 'oauth2',
+    title: 'menu.default:test:oauth2',
+    redirectTo: 'oauth2-client',
+    pathMatch: 'full'
   },
   {
     path: 'oauth2-client',
-    title: 'OAuth2 客户端',
+    title: 'menu.test:oauth2-client',
     data: { key: 'rbac-test-oauth2-client' },
     loadComponent: () => import('./oauth2-admin/client/oauth2-client-list.component').then(m => m.OAuth2ClientListComponent)
   },
   {
     path: 'oauth2-authorization',
-    title: 'OAuth2 授权记录',
+    title: 'menu.test:oauth2-authorization',
     data: { key: 'rbac-test-oauth2-authorization' },
     loadComponent: () => import('./oauth2-admin/authorization/oauth2-authorization-list.component').then(m => m.OAuth2AuthorizationListComponent)
   },
   {
     path: 'oauth2-consent',
-    title: 'OAuth2 授权同意',
+    title: 'menu.test:oauth2-consent',
     data: { key: 'rbac-test-oauth2-consent' },
     loadComponent: () => import('./oauth2-admin/consent/oauth2-consent-list.component').then(m => m.OAuth2ConsentListComponent)
-  },
-  { path: 'iot', loadChildren: () => import('./iot/iot-routing') }
+  }
 ] satisfies Route[];

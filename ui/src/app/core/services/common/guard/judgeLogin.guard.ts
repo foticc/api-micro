@@ -18,7 +18,7 @@ const canActivateChildFn: CanActivateFn = () => {
   if (isLogin) {
     return true;
   }
-  return router.parseUrl('/login');
+  return router.parseUrl('/login/login-form');
 };
 
 export const JudgeLoginGuard: CanActivateChildFn = (childRoute: ActivatedRouteSnapshot, state: RouterStateSnapshot) => {

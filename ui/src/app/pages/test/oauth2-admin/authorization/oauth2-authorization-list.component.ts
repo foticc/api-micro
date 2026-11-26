@@ -2,9 +2,6 @@ import { AfterViewInit, ChangeDetectionStrategy, Component, DestroyRef, inject, 
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 
-import { AuthorizationDTO, AuthorizationQueryFilter, setToLines } from '../../models/oauth2-admin.models';
-import { OAuth2AuthorizationDetailComponent } from './oauth2-authorization-detail/oauth2-authorization-detail.component';
-import { OAuth2AuthorizationService } from '../services/oauth2-authorization.service';
 import { AntTableComponent, AntTableConfig } from '@shared/components/ant-table/ant-table.component';
 import { CardTableWrapComponent } from '@shared/components/card-table-wrap/card-table-wrap.component';
 import { PageHeaderComponent, PageHeaderType } from '@shared/components/page-header/page-header.component';
@@ -20,6 +17,10 @@ import { NzInputModule } from 'ng-zorro-antd/input';
 import { NzMessageService } from 'ng-zorro-antd/message';
 import { NzModalService } from 'ng-zorro-antd/modal';
 import { NzTagModule } from 'ng-zorro-antd/tag';
+
+import { OAuth2AuthorizationDetailComponent } from './oauth2-authorization-detail/oauth2-authorization-detail.component';
+import { AuthorizationDTO, AuthorizationQueryFilter, setToLines } from '../../models/oauth2-admin.models';
+import { OAuth2AuthorizationService } from '../services/oauth2-authorization.service';
 
 @Component({
   selector: 'app-oauth2-authorization-list',

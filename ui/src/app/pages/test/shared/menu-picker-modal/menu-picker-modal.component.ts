@@ -17,7 +17,7 @@ import { NzSpinModule } from 'ng-zorro-antd/spin';
 import { NzTagModule } from 'ng-zorro-antd/tag';
 import { NzTreeModule } from 'ng-zorro-antd/tree';
 
-import { TestMenusService } from '../../menu/services/test-menus.service';
+import { TestMenusService } from '../../rbac/menu/services/test-menus.service';
 import {
   buildMenuPickerTreeNodes,
   collectDescendantIds,

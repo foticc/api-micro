@@ -1,4 +1,4 @@
-import { mockApiSyncResult } from '@app/pages/test/api/mock/api-sync.mock';
+import { mockApiSyncResult } from '@app/pages/test/rbac/api/mock/api-sync.mock';
 import { http, HttpResponse } from 'msw';
 
 export const rbacTestApiSync = [

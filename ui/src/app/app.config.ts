@@ -150,7 +150,13 @@ export const appConfig: ApplicationConfig = {
     provideTranslateService({
       fallbackLang: 'zh_CN' // 当翻译键缺失时的回退语言
     }),
-    provideTranslateHttpLoader({ prefix: './i18n/', suffix: '.json' }),
+    provideTranslateHttpLoader({
+      resources: [
+        { prefix: './i18n/', suffix: '.json' },
+        /** test 模块菜单文案，与主 i18n 深合并，不改动 public/i18n/*.json */
+        { prefix: './i18n/test/', suffix: '.json' }
+      ]
+    }),
     ...APPINIT_PROVIDES, // 项目启动之前，需要调用的一系列方法
     provideHttpClient(withInterceptors(httpInterceptors)),
     { provide: HTTP_INTERCEPTORS, useClass: LoginExpiredService, multi: true },

@@ -30,12 +30,12 @@ export interface TestOAuth2Settings {
 
 export const TEST_OAUTH2_SETTINGS: TestOAuth2Settings = {
   enabled: true,
-  issuer: 'http://127.0.0.1:9000',
+  issuer: 'http://spring-oauth-server:9000',
   clientId: 'public-client',
   scope: 'openid profile email',
   redirectPath: '/login/oauth-callback',
   endpointRewriteFrom: 'http://spring-oauth-server:8000',
-  endpointRewriteTo: 'http://127.0.0.1:9000'
+  endpointRewriteTo: 'http://spring-oauth-server:9000'
 };
 
 /** redirect_uri = origin + redirectPath，不含 #（Spring SAS 字节级匹配） */
@@ -51,7 +51,7 @@ export function buildTestOAuth2RedirectUri(settings: TestOAuth2Settings = TEST_O
   }
 
   const { protocol, hostname, port } = window.location;
-  const host = hostname === 'localhost' ? '127.0.0.1' : hostname;
+  const host = 'spring-oauth-client';
   const portPart = port ? `:${port}` : '';
   return `${protocol}//${host}${portPart}${path}`;
 }

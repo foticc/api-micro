@@ -26,7 +26,9 @@ export class RbacTestService {
     return this.http.post('/rbac/permissions/list', query ?? {});
   }
 
-  getPermissionsPageResource(param: () => SearchCommonVO<PermissionListFilters>): HttpResourceRef<PageInfo<RbacPermissionPageItem>> {
+  getPermissionsPageResource(
+    param: () => SearchCommonVO<PermissionListFilters> | undefined
+  ): HttpResourceRef<PageInfo<RbacPermissionPageItem>> {
     return this.http.postResource<PageInfo<RbacPermissionPageItem>>('/rbac/permissions/page', param, { showLoading: true });
   }
 
