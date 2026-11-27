@@ -1,0 +1,31 @@
+{
+  "menu": {
+    "default:test": "測試",
+    "default:test:dict": "字典管理",
+    "default:test:dict:add": "字典類型新增",
+    "default:test:dict:edit": "字典類型編輯",
+    "default:test:dict:del": "字典類型刪除",
+    "default:test:dict:item:add": "字典項新增",
+    "default:test:dict:item:edit": "字典項編輯",
+    "default:test:dict:item:del": "字典項刪除",
+    "default:test:rbac": "RBAC",
+    "default:test:rbac:permissions": "權限資源組",
+    "default:test:rbac:rbac-role-assignment": "角色分配",
+    "default:test:rbac:rbac-test-menu": "選單管理（測試）",
+    "default:test:rbac:account": "帳號管理（測試）",
+    "default:test:rbac:test:api": "API 資源管理",
+    "default:test:demo": "DEMO",
+    "default:test:demo:rbac-test-audit-demo": "審計演示（測試）",
+    "default:test:demo:codegen": "代碼生成（測試）",
+    "default:test:demo:product": "Product（測試）",
+    "default:test:iot": "IOT",
+    "default:test:iot:iot-product": "IoT 產品",
+    "default:test:iot:iot-device": "IoT 設備",
+    "default:test:iot:iot-property": "IoT 測點",
+    "default:test:iot:iot-demo": "IoTDB 聯調",
+    "default:test:oauth2": "OAuth2",
+    "test:oauth2-client": "OAuth2 客戶端",
+    "test:oauth2-authorization": "OAuth2 授權記錄",
+    "test:oauth2-consent": "OAuth2 授權同意"
+  }
+}

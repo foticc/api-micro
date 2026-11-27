@@ -1,0 +1,31 @@
+{
+  "menu": {
+    "default:test": "Test",
+    "default:test:dict": "Dictionary",
+    "default:test:dict:add": "Add Dictionary Type",
+    "default:test:dict:edit": "Edit Dictionary Type",
+    "default:test:dict:del": "Delete Dictionary Type",
+    "default:test:dict:item:add": "Add Dictionary Item",
+    "default:test:dict:item:edit": "Edit Dictionary Item",
+    "default:test:dict:item:del": "Delete Dictionary Item",
+    "default:test:rbac": "RBAC",
+    "default:test:rbac:permissions": "Permission Groups",
+    "default:test:rbac:rbac-role-assignment": "Role Assignment",
+    "default:test:rbac:rbac-test-menu": "Menu Management (Test)",
+    "default:test:rbac:account": "Account Management (Test)",
+    "default:test:rbac:test:api": "API Resources",
+    "default:test:demo": "DEMO",
+    "default:test:demo:rbac-test-audit-demo": "Audit Demo (Test)",
+    "default:test:demo:codegen": "Code Generation (Test)",
+    "default:test:demo:product": "Product (Test)",
+    "default:test:iot": "IOT",
+    "default:test:iot:iot-product": "IoT Products",
+    "default:test:iot:iot-device": "IoT Devices",
+    "default:test:iot:iot-property": "IoT Properties",
+    "default:test:iot:iot-demo": "IoTDB Demo",
+    "default:test:oauth2": "OAuth2",
+    "test:oauth2-client": "OAuth2 Clients",
+    "test:oauth2-authorization": "OAuth2 Authorizations",
+    "test:oauth2-consent": "OAuth2 Consents"
+  }
+}

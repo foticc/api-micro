@@ -1,0 +1,31 @@
+{
+  "menu": {
+    "default:test": "Kiểm thử",
+    "default:test:dict": "Từ điển",
+    "default:test:dict:add": "Thêm loại từ điển",
+    "default:test:dict:edit": "Sửa loại từ điển",
+    "default:test:dict:del": "Xóa loại từ điển",
+    "default:test:dict:item:add": "Thêm mục từ điển",
+    "default:test:dict:item:edit": "Sửa mục từ điển",
+    "default:test:dict:item:del": "Xóa mục từ điển",
+    "default:test:rbac": "RBAC",
+    "default:test:rbac:permissions": "Nhóm quyền",
+    "default:test:rbac:rbac-role-assignment": "Phân quyền vai trò",
+    "default:test:rbac:rbac-test-menu": "Quản lý menu (Test)",
+    "default:test:rbac:account": "Quản lý tài khoản (Test)",
+    "default:test:rbac:test:api": "Tài nguyên API",
+    "default:test:demo": "DEMO",
+    "default:test:demo:rbac-test-audit-demo": "Demo kiểm toán (Test)",
+    "default:test:demo:codegen": "Sinh mã (Test)",
+    "default:test:demo:product": "Product (Test)",
+    "default:test:iot": "IOT",
+    "default:test:iot:iot-product": "Sản phẩm IoT",
+    "default:test:iot:iot-device": "Thiết bị IoT",
+    "default:test:iot:iot-property": "Thuộc tính IoT",
+    "default:test:iot:iot-demo": "Demo IoTDB",
+    "default:test:oauth2": "OAuth2",
+    "test:oauth2-client": "OAuth2 Client",
+    "test:oauth2-authorization": "OAuth2 Authorization",
+    "test:oauth2-consent": "OAuth2 Consent"
+  }
+}
